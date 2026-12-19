@@ -71,7 +71,7 @@ if not chain:
     st.markdown("[Get your free API key here](https://console.groq.com)")
 
 else:
-    ## Display the chat messages
+    ## Display message 
 
     for message in st.session_state.messages:
         with st.chat_message(message["role"]):
@@ -103,8 +103,6 @@ else:
                 
             except Exception as e:
                 st.error(f"Error: {str(e)}")
-
-## Examples
 
 st.markdown("---")
 st.markdown("### 💡 Try these examples:")
