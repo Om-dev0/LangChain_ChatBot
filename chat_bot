@@ -15,8 +15,8 @@ import os
 st.set_page_config(page_title="Simple LangChain Chatbot with Groq", page_icon="🚀")
 
 # Title
-st.title("🚀 Simple LangChain Chat with Groq")
-st.markdown("Learn LangChain basics with Groq's ultra-fast inference!")
+st.title("Simple LangChain Chat with Groq")
+st.markdown("Learn LangChain Basic With GRoq's')
 
 with st.sidebar:
     st.header("Settings")
