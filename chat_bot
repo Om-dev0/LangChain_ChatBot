@@ -61,7 +61,7 @@ def get_chain(api_key,model_name):
     ## create chain
     chain=prompt| llm | StrOutputParser()
 
-    return chain
+    return chain  
 
 ## get chain
 chain=get_chain(api_key,model_name)
